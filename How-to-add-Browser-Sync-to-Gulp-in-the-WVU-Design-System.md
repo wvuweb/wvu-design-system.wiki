@@ -33,7 +33,7 @@ gulp.task('move-js-files', function () {
     './node_modules/twitter-fetcher/js/twitterFetcher_min.js',
     './node_modules/fontfaceobserver/fontfaceobserver.js',
     './node_modules/magnific-popup/dist/jquery.magnific-popup.min.js',
-    './node_modules/responsive-nav/client/dist/responsive-nav.js'
+    './node_modules/responsive-nav/responsive-nav.js'
   ], { base: './node_modules' })
     .pipe(rename(function (file) {
     // this removes the last parent directory of the relative file path
